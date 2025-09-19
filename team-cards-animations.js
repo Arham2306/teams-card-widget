@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function () {
     opacity: 0,
     duration: 0.6,
     stagger: 0.2,
-    ease: "power2.out",
+    ease: "power1.out",
   });
 
   // Hover animations for cards
